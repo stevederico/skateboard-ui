@@ -1,3 +1,7 @@
+5.28.0
+
+  Update cross-spawn
+
 5.27.0
 
   Auth dialog follows the route
