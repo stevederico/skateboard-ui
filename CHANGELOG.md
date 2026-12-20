@@ -1,3 +1,9 @@
+5.29.0
+
+  Update vite
+  Update minimatch
+  Update semver
+
 5.28.0
 
   Update cross-spawn
